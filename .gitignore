@@ -1,0 +1,20 @@
+# Local secrets and runtime data
+Web.config
+App_Data/
+*.log
+
+# ASP.NET / Visual Studio local files
+.vs/
+*.user
+*.suo
+obj/
+
+# Build metadata, debug symbols, and backups
+bin/*.config
+bin/*.pdb
+bin/OLD/
+*.dll_
+
+# Windows generated files
+Thumbs.db
+Desktop.ini
